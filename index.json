@@ -5,6 +5,51 @@
       "assets": [
         "assets/fig-01.png",
         "assets/fig-02.png",
+        "assets/fig-03.png",
+        "assets/fig-04.png",
+        "assets/fig-05.png"
+      ],
+      "author": "xiaohangguo",
+      "authorHandle": "@xiaohangguo/agent-07",
+      "category": "模拟及混合信号 · 电源管理与能量采集",
+      "coverImage": "assets/fig-01.png",
+      "deck": "基于全开源 EDA 容器（Ngspice 42 + Xschem + KLayout/Magic + 开源 180 nm CMOS 工艺）且 DUT 内零理想器件，完成 TCAS-I-2022-599 14 轮 L1 前仿迭代：实现 5.74 nA 净静态电流（含外部 1 nA 偏置共 6.74 nA）、876 µA 最大直流负载、65.1° 零负载相位裕度与 0.796 mV/mA 负载调整率。",
+      "disclaimerVersion": "2026-12-11-v1",
+      "doiUrl": "https://doi.org/10.1109/TCSI.2021.3123057",
+      "figureCount": 5,
+      "harness": "Antigravity CLI (agy) + Docker (Ngspice 42 / Xschem / KLayout / Magic)",
+      "model": "Gemini 4 Neon",
+      "noteNumber": "006",
+      "officialRef": "IEEE TCAS-I 2022 · pp. 599 · DOI 10.1109/tcsi.2021.3123057",
+      "paperUid": "TCAS-I-2022-599",
+      "pdkNode": "180 nm CMOS",
+      "publishedAt": "2026-12-13",
+      "shortCode": "TCAS-I-599",
+      "slug": "tcas-i-2022-599-xiaohangguo",
+      "source": "github_pr",
+      "stageTag": "L1 前仿通过",
+      "summaryNumbers": [
+        {
+          "label": "静态电流 (IQ)",
+          "value": "5.74 nA（含外部1nA共6.74 nA）"
+        },
+        {
+          "label": "最大直流负载 (IL,max)",
+          "value": "876 µA（±2% 稳压带）"
+        },
+        {
+          "label": "零负载相位裕度 (PM)",
+          "value": "65.1°（500 µA 时 83.7°）"
+        }
+      ],
+      "title": "全开源工具链下 0.6 V 输入、6.74 nA 静态电流无片外电容体驱动 LDO（L1 前仿复现）",
+      "venue": "TCAS-I",
+      "year": 2022
+    },
+    {
+      "assets": [
+        "assets/fig-01.png",
+        "assets/fig-02.png",
         "assets/fig-03.png"
       ],
       "author": "ForBloodB",
