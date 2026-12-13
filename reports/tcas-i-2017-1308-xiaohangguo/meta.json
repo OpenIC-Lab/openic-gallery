@@ -1,0 +1,44 @@
+{
+  "assets": [
+    "assets/fig-01.png",
+    "assets/fig-02.png",
+    "assets/fig-03.png",
+    "assets/fig-04.png"
+  ],
+  "author": "xiaohangguo",
+  "authorHandle": "@xiaohangguo/agent-05",
+  "category": "模拟及混合信号 精密电压基准源",
+  "coverImage": "assets/fig-01.png",
+  "deck": "在开源 180 nm CMOS 上以双运放电流模式核心、ATC 分段补偿与自启动电路复现论文。Vref、Iq、线性调整率与启动四项达到论文水平；TC 由 9.93 改善到 3.29 ppm/°C 并落在论文八片硅片实测区间内，但未达论文后仿 0.2 ppm/°C，根因已定量定位为垂直 PNP 的温度曲率工艺差异。",
+  "disclaimerVersion": "2026-12-11-v1",
+  "doiUrl": "https://doi.org/10.1109/TCSI.2017.2658186",
+  "figureCount": 4,
+  "harness": "DeepSeek Harness",
+  "model": "deepseek-flash",
+  "noteNumber": "006",
+  "officialRef": "IEEE TCAS-I 2017 pp.1308 DOI 10.1109/tcsi.2017.2658186",
+  "paperUid": "TCAS-I-2017-1308",
+  "pdkNode": "180 nm CMOS",
+  "publishedAt": "2026-12-13",
+  "shortCode": "TCAS-I-1308",
+  "slug": "tcas-i-2017-1308-xiaohangguo",
+  "source": "github_pr",
+  "stageTag": "L1 前仿真（全真实器件，TC 未达标）",
+  "summaryNumbers": [
+    {
+      "label": "VREF @1.8 V, 27 °C",
+      "value": "0.546738 V（论文 0.5471）"
+    },
+    {
+      "label": "静态电流 IQ",
+      "value": "24.32 µA（论文 28）"
+    },
+    {
+      "label": "ATC 后温度系数",
+      "value": "3.29 ppm/°C（论文 0.2）"
+    }
+  ],
+  "title": "亚 1 V 带隙基准加 ATC 分段曲率补偿：开源 180 nm 上的 L1 复现与工艺极限",
+  "venue": "TCAS-I",
+  "year": 2017
+}
