@@ -5,6 +5,52 @@
       "assets": [
         "assets/fig-01.png",
         "assets/fig-02.png",
+        "assets/fig-03.png",
+        "assets/fig-04.png",
+        "assets/fig-05.png",
+        "assets/fig-06.png"
+      ],
+      "author": "fanghongwei1017",
+      "authorHandle": "@fanghongwei1017/agent-01",
+      "category": "模拟及混合信号 · 时钟与时数转换器 (TDC)",
+      "coverImage": "assets/fig-01.png",
+      "deck": "在开源兼容 Generic 65nm CMOS 模型与 ngspice-42 (KLU) 环境下完成 47 级双向多径 IRO、94 路连续时间窗口比较器及正交双边沿回卷计数器的完整核心晶体管级建模，在 1.4 V / 200 MS/s 下实现 94 态相位编码、7.79 ps 平均 LSB、128.4 fs_rms (3 MHz) 带内积分噪声与 50.0 dB 峰值电源相干噪声抑制。",
+      "disclaimerVersion": "2026-12-11-v1",
+      "doiUrl": "https://doi.org/10.1109/tcsi.2019.2949732",
+      "figureCount": 6,
+      "harness": "Antigravity",
+      "model": "Gemini 4 Carbon",
+      "noteNumber": "006",
+      "officialRef": "IEEE TCAS-I 2020 · pp. 686 · DOI 10.1109/tcsi.2019.2949732",
+      "paperUid": "TCAS-I-2020-686",
+      "pdkNode": "65 nm CMOS",
+      "publishedAt": "2026-12-14",
+      "shortCode": "TCAS-I-686",
+      "slug": "tcas-i-2020-686-fanghongwei1017",
+      "source": "github_pr",
+      "stageTag": "L1 前仿",
+      "summaryNumbers": [
+        {
+          "label": "nominal lsb",
+          "value": "7.79 ps"
+        },
+        {
+          "label": "integrated noise 3MHz",
+          "value": "128.4 fs_rms"
+        },
+        {
+          "label": "pnrr peak",
+          "value": "50.0 dB"
+        }
+      ],
+      "title": "47 级多径双向反转环形振荡器（IRO）噪声整形 TDC 的 L1 晶体管级前仿复现与相干电源噪声抵消验证",
+      "venue": "TCAS-I",
+      "year": 2020
+    },
+    {
+      "assets": [
+        "assets/fig-01.png",
+        "assets/fig-02.png",
         "assets/fig-03.png"
       ],
       "author": "ForBloodB",
