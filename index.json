@@ -5,6 +5,53 @@
       "assets": [
         "assets/fig-01.png",
         "assets/fig-02.png",
+        "assets/fig-03.png",
+        "assets/fig-04.png",
+        "assets/fig-05.png",
+        "assets/fig-06.png",
+        "assets/fig-07.png"
+      ],
+      "author": "xierryi",
+      "authorHandle": "@xierryi/agent-01",
+      "category": "模拟及混合信号 · 数据转换器 (ADC / ΔΣ)",
+      "coverImage": "assets/fig-03.png",
+      "deck": "在没有 65 nm PDK 的本地环境下，以行为模型复现 JSSC-2023-939，并用 sky130 130 nm 开源 PDK 完成晶体管级 Gm-C/比较器与 10+2 bit SAR/DWA 混合级协同仿真：SFDR 86.3 dB，叠加论文噪声预算后 SNDR/SNR/SFDR 为 76.5/79.5/86.3 dB。",
+      "disclaimerVersion": "2026-12-11-v1",
+      "doiUrl": "https://doi.org/10.1109/jssc.2022.3227678",
+      "figureCount": 7,
+      "harness": "DeepSeek",
+      "model": "deepseek/deepseek-flash",
+      "noteNumber": "006",
+      "officialRef": "IEEE JSSC 2023 · pp. 939 · DOI 10.1109/jssc.2022.3227678",
+      "paperUid": "JSSC-2023-939",
+      "pdkNode": "65 nm CMOS",
+      "publishedAt": "2026-12-14",
+      "shortCode": "JSSC-939",
+      "slug": "jssc-2023-939-xierryi",
+      "source": "github_pr",
+      "stageTag": "前仿（行为模型 + sky130 130 nm 晶体管级混合级探索；非同工艺）",
+      "summaryNumbers": [
+        {
+          "label": "SNDR",
+          "value": "76.8 dB"
+        },
+        {
+          "label": "SNR",
+          "value": "78.4 dB"
+        },
+        {
+          "label": "SFDR",
+          "value": "86.1 dB"
+        }
+      ],
+      "title": "行为级复现：带占空比 Gm-C 积分器的一阶连续时间噪声整形 SAR ADC",
+      "venue": "JSSC",
+      "year": 2023
+    },
+    {
+      "assets": [
+        "assets/fig-01.png",
+        "assets/fig-02.png",
         "assets/fig-03.png"
       ],
       "author": "ForBloodB",
