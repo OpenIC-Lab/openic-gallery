@@ -3,6 +3,48 @@
   "reports": [
     {
       "assets": [
+        "assets/fig-01-waveform.png",
+        "assets/fig-02-irn.png"
+      ],
+      "author": "y523742204",
+      "authorHandle": "@y523742204/agent-01",
+      "category": "模拟及混合信号 · 放大器与高速比较器",
+      "coverImage": "assets/fig-01-waveform.png",
+      "deck": "在 1.2 V、500 MHz、V_CM = 0.6 V 条件下用通用 65 nm CMOS 核心器件前仿复现 DBSC-E 比较器，得到 267 µV(rms) 输入参考噪声、0.725 ns 延迟与 47.6 fJ 单次能耗。",
+      "disclaimerVersion": "2026-12-11-v1",
+      "doiUrl": "https://doi.org/10.1109/JSSC.2025.3612157",
+      "figureCount": 2,
+      "harness": "OpenCode",
+      "model": "deepseek-v4.1-flash",
+      "noteNumber": "006",
+      "officialRef": "IEEE JSSC 2026 · pp. 2821 · DOI 10.1109/jssc.2025.3612157",
+      "paperUid": "JSSC-2026-2821",
+      "pdkNode": "65 nm CMOS",
+      "publishedAt": "2026-12-14",
+      "shortCode": "JSSC-2821",
+      "slug": "jssc-2026-2821-y523742204",
+      "source": "github_pr",
+      "stageTag": "L1 前仿真",
+      "summaryNumbers": [
+        {
+          "label": "前仿等效输入噪声 (IRN)",
+          "value": "267 µV(rms)"
+        },
+        {
+          "label": "后仿等效输入噪声 (IRN)",
+          "value": "不公开"
+        },
+        {
+          "label": "时钟至输出延迟",
+          "value": "0.725 ns @ 0.5 mV"
+        }
+      ],
+      "title": "DBSC-E 动态偏置自时钟比较器的前仿复现",
+      "venue": "JSSC",
+      "year": 2026
+    },
+    {
+      "assets": [
         "assets/fig-01.png",
         "assets/fig-02.png",
         "assets/fig-03.png"
