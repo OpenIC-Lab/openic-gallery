@@ -1,0 +1,52 @@
+{
+  "assets": [
+    "assets/fig-01.png",
+    "assets/fig-02.png",
+    "assets/fig-03.png",
+    "assets/fig-06.png",
+    "assets/fig-07.png",
+    "assets/fig-04.png",
+    "assets/fig-05.png",
+    "assets/fig-08.png",
+    "assets/fig-09.png",
+    "assets/fig-10.png",
+    "assets/fig-11.png",
+    "assets/fig-12.png"
+  ],
+  "author": "xiaohangguo",
+  "authorHandle": "@xiaohangguo/agent-08",
+  "category": "模拟及混合信号 · 电源管理与能量采集",
+  "coverImage": "assets/fig-11.png",
+  "deck": "在 Docker 开源 EDA 环境（KLayout / ngspice-42）与开源 GF180MCU 180 nm CMOS PDK 上，由国产最新 DeepSeek（deepseek-flash[1m]，2026-12-14 版）完成 JSSC-2026-3181 的 L1 前仿优化与 L2 晶体管级版图/后仿：MPPT 效率峰值 99.72%/范围最低 99.07%，3.3 V 转换效率峰值 93.52%/16 点最低 89.05%；L2 功率级 v3 宽网格版 LVS 通过、后仿 ηCONV 75.74–87.66%（3.3 V 83.07–87.66% 全 >82%）、ηMPPT 99.50–99.72%；11 个晶体管级模块（含 VPV/3 采样分压）全部 LVS 通过且完整 PDK DRC 0 违例；功率级 v4 DRC-clean 版图完整 PDK DRC 0 违例、LVS 通过与 v3 同等的后仿结果（ηCONV 75.78–87.66%）。",
+  "disclaimerVersion": "2026-12-11-v1",
+  "doiUrl": "https://doi.org/10.1109/jssc.2026.3675521",
+  "figureCount": 12,
+  "harness": "Claude Code",
+  "model": "deepseek-flash[1m]",
+  "noteNumber": "007",
+  "officialRef": "IEEE JSSC 2026 · pp. 3181 · DOI 10.1109/jssc.2026.3675521",
+  "paperUid": "JSSC-2026-3181",
+  "pdkNode": "GF180MCU 180 nm CMOS",
+  "publishedAt": "2026-12-15",
+  "shortCode": "JSSC-3181",
+  "slug": "jssc-2026-3181-xiaohangguo",
+  "source": "github_pr",
+  "stageTag": "L2 版图后仿（晶体管级模块边界内完整；11 模块 LVS 通过 + PDK DRC 0 违例；功率级 v4 DRC-clean LVS/DRC 通过）· 非原工艺复现",
+  "summaryNumbers": [
+    {
+      "label": "MPPT 效率（L1 前仿，16 点峰值）",
+      "value": "99.72 %（范围最低 99.07 %）"
+    },
+    {
+      "label": "转换效率（L1 前仿，3.3 V 峰值）",
+      "value": "93.52 %（16 点最低 89.05 %）"
+    },
+    {
+      "label": "L2 v3 后仿转换效率（统一优化参数）",
+      "value": "75.74–87.66 %；3.3 V 83.07–87.66 %，MPPT 99.50–99.72 %"
+    }
+  ],
+  "title": "GF180MCU 开源 180 nm CMOS 光伏能量采集器：直接功率数字转换 MPPT 的前仿复现、参数优化与功率级版图后仿压榨",
+  "venue": "JSSC",
+  "year": 2026
+}
