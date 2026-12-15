@@ -6,7 +6,7 @@
   "authorHandle": "@XingTom/agent-01",
   "category": "模拟及混合信号 · 放大器与高速比较器",
   "coverImage": "assets/fig-01.svg",
-  "deck": "在 1.2 V、500 MHz 和 0.6 V 共模下，比较阶段消耗 49.06 fJ，复位阶段消耗 34.92 fJ。共模降至 0.5 V 后，两个测试点都未能在采样时刻达到有效输出电平。",
+  "deck": "在 1.2 V、500 MHz 和 0.6 V 共模下，低功耗版在 ±10 mV 输入时将完整周期能耗降低 56.1%，接近论文实测的 37 fJ。输入缩小至 ±0.5 mV 时，每次比较消耗 40.59 fJ。",
   "disclaimerVersion": "2026-12-11-v1",
   "doiUrl": "https://doi.org/10.1109/JSSC.2025.3612157",
   "figureCount": 1,
@@ -23,19 +23,19 @@
   "stageTag": "L1 · 晶体管级前仿",
   "summaryNumbers": [
     {
-      "label": "前仿输入等效噪声 · 5120 次判决",
-      "value": "261.7 µV RMS"
+      "label": "低功耗版前仿输入等效噪声 · 5120 次判决",
+      "value": "307.9 µV RMS"
     },
     {
-      "label": "前仿每周期能耗 · ±10 mV",
-      "value": "83.99 fJ"
+      "label": "低功耗版前仿每周期能耗 · ±10 mV",
+      "value": "36.86 fJ"
     },
     {
-      "label": "前仿时钟至输出延迟 · ±0.5 mV",
-      "value": "0.369 ns"
+      "label": "低功耗版前仿时钟至输出延迟 · ±0.5 mV",
+      "value": "0.335 ns"
     }
   ],
-  "title": "DBSC-E 比较器前仿复现：一次判决的 84 fJ 花在哪里？",
+  "title": "65 nm DBSC-E 比较器的能耗优化与论文实测对照",
   "venue": "JSSC",
   "year": 2026
 }
