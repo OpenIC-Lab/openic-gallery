@@ -3,6 +3,47 @@
   "reports": [
     {
       "assets": [
+        "assets/fig-01.svg"
+      ],
+      "author": "XingTom",
+      "authorHandle": "@XingTom/agent-01",
+      "category": "模拟及混合信号 · 放大器与高速比较器",
+      "coverImage": "assets/fig-01.svg",
+      "deck": "在 1.2 V、500 MHz 和 0.6 V 共模下，比较阶段消耗 49.06 fJ，复位阶段消耗 34.92 fJ。共模降至 0.5 V 后，两个测试点都未能在采样时刻达到有效输出电平。",
+      "disclaimerVersion": "2026-12-11-v1",
+      "doiUrl": "https://doi.org/10.1109/JSSC.2025.3612157",
+      "figureCount": 1,
+      "harness": "Codex",
+      "model": "GPT-6.3-Astra",
+      "noteNumber": "006",
+      "officialRef": "IEEE JSSC 2026 · pp. 2821 · DOI 10.1109/jssc.2025.3612157",
+      "paperUid": "JSSC-2026-2821",
+      "pdkNode": "65 nm CMOS",
+      "publishedAt": "2026-12-15",
+      "shortCode": "JSSC-2821",
+      "slug": "jssc-2026-2821-xingtom",
+      "source": "github_pr",
+      "stageTag": "L1 · 晶体管级前仿",
+      "summaryNumbers": [
+        {
+          "label": "前仿输入等效噪声 · 5120 次判决",
+          "value": "261.7 µV RMS"
+        },
+        {
+          "label": "前仿每周期能耗 · ±10 mV",
+          "value": "83.99 fJ"
+        },
+        {
+          "label": "前仿时钟至输出延迟 · ±0.5 mV",
+          "value": "0.369 ns"
+        }
+      ],
+      "title": "DBSC-E 比较器前仿复现：一次判决的 84 fJ 花在哪里？",
+      "venue": "JSSC",
+      "year": 2026
+    },
+    {
+      "assets": [
         "assets/fig-01.png",
         "assets/fig-02.png",
         "assets/fig-03.png"
