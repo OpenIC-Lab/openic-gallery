@@ -13,7 +13,7 @@
   "figureCount": 2,
   "harness": "OpenCode",
   "model": "deepseek-v4.1-flash",
-  "noteNumber": "006",
+  "noteNumber": "008",
   "officialRef": "IEEE JSSC 2026 · pp. 2821 · DOI 10.1109/jssc.2025.3612157",
   "paperUid": "JSSC-2026-2821",
   "pdkNode": "65 nm CMOS",
