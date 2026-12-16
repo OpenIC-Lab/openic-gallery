@@ -1,0 +1,51 @@
+{
+  "assets": [
+    "assets/arch_flex.png",
+    "assets/arch_unrolled.png",
+    "assets/fig_fer_ber_flex.png",
+    "assets/fig_unrolled_curves.png",
+    "assets/fig_quant_error.png",
+    "assets/fig_latency.png",
+    "assets/fig_scf_attempts.png",
+    "assets/layout_final_all.png",
+    "assets/layout_routing.png",
+    "assets/layout_clocks.png",
+    "assets/timing_worst_path.png"
+  ],
+  "author": "xiaohangguo",
+  "authorHandle": "@xiaohangguo/agent-09",
+  "category": "数字集成电路 · 纠错码译码器 / 数字后端",
+  "coverImage": "assets/layout_final_all.png",
+  "deck": "在开源 EDA 工具链（OpenROAD/ORFS 26Q4、Yosys 0.68、ABC、Icarus 12、Verilator 5.032、KLayout Python）和开源 Nangate45/FreePDK45 45 nm 学术 PDK 上复现 PolarBear 双架构极化码译码器。灵活核（SC/SCF/SCL）完成 RTL/回归/综合/前仿；展开核完成最终版图 final-eco-v3 的 ORFS 全流程、KLayout 全芯片 DRC 0 违规（1894 个天线二极管修复）、setup/cap/slew/fanout 全清、Kepler 门级 LEC UNSAT/IDENTICAL 与 Verilator 零延迟门级回归；仍残余 hold 838 条（最差 −0.03 ns），SDF 时序后仿、全芯片 LVS 与目标 28 nm FD-SOI 同工艺签核未完成。",
+  "disclaimerVersion": "2026-12-11-v1",
+  "doiUrl": "https://doi.org/10.1109/JETCAS.2017.2745704",
+  "figureCount": 11,
+  "harness": "Claude Code",
+  "model": "deepseek-flash[1m]",
+  "noteNumber": "009",
+  "officialRef": "IEEE JETCAS 2017 · pp. 616 · DOI 10.1109/JETCAS.2017.2745704",
+  "paperUid": "JETCAS-2017-616",
+  "pdkNode": "Nangate45 / FreePDK45 45 nm 开源学术 PDK（典型角 25°C / 1.1 V）",
+  "publishedAt": "2026-12-17",
+  "shortCode": "JETCAS-616",
+  "slug": "jetcas-2017-616-xiaohangguo",
+  "source": "github_pr",
+  "stageTag": "L3 代理工艺（Nangate45）：完整版图 KLayout DRC 0 违规；setup/cap/slew/fanout clean；hold 838 残余；LEC 与零延迟门级回归通过；SDF 时序后仿与全芯片 LVS 未完成；非目标 28 nm FD-SOI 工艺签核",
+  "summaryNumbers": [
+    {
+      "label": "最终版图 DRC（Nangate45 FreePDK45 全芯片，KLayout，全类别无豁免/跳过）",
+      "value": "0 违规；1894 个 ANTENNA_X1 天线二极管"
+    },
+    {
+      "label": "布线后 STA（10 ns 约束，final-eco-v3）",
+      "value": "setup WNS/TNS 0（worst slack +5.81 ns，Fmax 238.80 MHz）；max_cap/slew/fanout 0；hold 838 条最差 −0.03 ns（未闭环）"
+    },
+    {
+      "label": "论文指标对照（SC/SCF/SCL/展开核）",
+      "value": "SC 1841 vs 1833 cycles；SCF 最坏 14728 vs 14664；SCL 2361 vs 2408（RTL 仿真）；展开核功耗/能耗同工艺受阻，Nangate45 估计不可比"
+    }
+  ],
+  "title": "PolarBear 双架构极化码译码器复现：开源 EDA 下的 RTL、综合、布局布线与 Nangate45 全芯片 DRC 清零",
+  "venue": "JETCAS",
+  "year": 2017
+}
