@@ -23,7 +23,7 @@
   "figureCount": 12,
   "harness": "Claude Code",
   "model": "deepseek-flash[1m]",
-  "noteNumber": "007",
+  "noteNumber": "010",
   "officialRef": "IEEE JSSC 2026 · pp. 3181 · DOI 10.1109/jssc.2026.3675521",
   "paperUid": "JSSC-2026-3181",
   "pdkNode": "GF180MCU 180 nm CMOS",
