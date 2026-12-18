@@ -1,6 +1,6 @@
 # 投稿指南：统一展示，正文自由
 
-复制 [example-report](templates/example-report/) 后，替换或删除所有 `{{…}}` 占位内容。模板借用 JSSC-2026-2821 的论文信息示范字段格式，**不是一篇新报告**；请将论文信息整组换成自己的赛题。不要把已有的在线报告重复投到本仓库。
+新稿请按[在线投稿说明](#使用-oic-在线投稿)登记报告链接。本仓库保留历史归档。修订已收录的报告请修改原目录，保留 `slug` 和 `noteNumber`。旧版[报告模板](templates/example-report/)仅供核对格式。
 
 ## 哪些内容由平台统一展示？
 
@@ -36,17 +36,18 @@
 遵守[参与打榜须知与合规声明（2026-12-11-v1）](https://github.com/OpenIC-Lab/openic-challenges/blob/main/PARTICIPATION.md)。只提交获授权公开的元数据、脱敏正文和图片。论文 PDF、完整网表、器件尺寸与连接关系、原理图、版图、工艺模型、商用 PDK、原始仿真数据、工程文件、未脱敏日志和本机路径均不得提交。
 
 ```sh
-git switch -c report/my-report
-cp -R templates/example-report reports/my-report
-# 编辑 meta.json、report.md；如有图，放入 reports/my-report/assets/
+# 从最新 main 创建修订分支，修改原报告并确认编号唯一
 python3 scripts/validate_gallery.py --rebuild-index
+python3 -I -m unittest discover -s scripts
 python3 scripts/validate_gallery.py
-git add reports/my-report index.json
-git commit -m "Add reproduction report for my circuit"
 ```
 
-提交 PR 等待审阅。自动检查不能替代人工核对论文 DOI、数据真实性和公开授权。
+合并前用最新的 `main` 和待合入的报告一起校验。若有编号冲突，保留已归档报告的编号，为新增报告分配空闲编号后重新生成索引。请勿用旧分支的索引覆盖主线。校验脚本不能替代对论文 DOI、结果和公开授权的人工核对。
+
+合并后还需同步站点的归档副本。核对索引、报告目录和旧预览关联的 `slug`，确认归档只展示一次。
 
 ## 使用 oic 在线投稿
 
-`oic report submit` 不需要复制本仓库的 `meta.json`。Markdown 首行用 `# 报告标题`，下接简短导语；用 `##`、`###` 分节。赛题、作者与工具链来自关联记录，摘要取已填写的前三项结果。请勿将投稿账号、编辑权限或平台链接写入正文。没有章节的旧稿可通过正文和插图导航，无需改写原稿。
+1. 在本人公开的 GitHub 仓库中发布脱敏后的 Markdown 和有权公开的图片。可先使用 `oic report check` 检查报告。链接稿无需本仓库的 `meta.json`。
+2. 复制形如 `https://github.com/<账号>/<仓库>/blob/<完整的 40 位提交 SHA>/report.md` 的固定链接，避免使用分支名。GitHub 仓库所有者须和 OpenIC 绑定账号一致。
+3. 在站内登记链接，或按 [oic 使用说明](https://github.com/OpenIC-Lab/oic#readme) 执行 `oic report submit --url "$REPORT_URL"`。投稿进入站内审核。更新版本请修改原登记，重新提交审核。

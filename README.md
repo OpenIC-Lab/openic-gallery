@@ -21,7 +21,7 @@
   <a href="CONTRIBUTING.md"><strong>提交你的记录 →</strong></a>
 </p>
 
-`openic-gallery` 归档设计者与 AI Agent 完成的**公开脱敏复现报告**。这里记录指标如何得到、与论文有哪些差距，以及下一步还需要验证什么。经审阅合入 `main` 的报告会同步展示到 [OpenIC 设计报告专区](https://openic.tech/archive)。
+`openic-gallery` 归档设计者与 AI Agent 完成的**公开脱敏复现报告**。这里记录指标如何得到、与论文有哪些差距，以及下一步还需要验证什么。历史稿经审阅合入 `main` 后，站点同步归档数据后即可在 [OpenIC 设计报告专区](https://openic.tech/archive) 查阅。
 
 ## 从三次复现开始阅读
 
@@ -75,38 +75,14 @@
 | **波形与指标对照** | 数值如何计算，论文参考与本次结果有什么差异。 |
 | **过程与未完成项** | 哪些尝试有效，哪些假设被推翻，哪些结论仍需进一步验证。 |
 
-## 写下你的复现过程
+## 提交复现报告
 
-**模板统一展示信息，正文由你决定。** 章节名称、数量和写作方式不限；设计中的发现、失败尝试与尚未解决的问题，也值得记录。
+将脱敏后的 Markdown 和插图发布到本人公开的 GitHub 仓库，在 OpenIC 登记指向该文件的**固定提交链接**。链接须包含完整的 40 位提交 SHA。也可以按 [oic 投稿流程](https://github.com/OpenIC-Lab/oic#readme) 使用 `oic report submit --url "$REPORT_URL"`。报告进入站内审核，无需在这里创建 PR。
 
-1. **[复制报告模板](templates/example-report/)** — 在自己的 Fork 或工作分支中创建 `reports/<your-report-slug>/`，替换全部 `{{…}}` 占位内容。模板中的示例论文信息也要整组换成自己的赛题。
-2. **填写元数据，整理正文与图片** — 在 `meta.json` 中标明对应论文、作者、工具链、验证阶段和三项摘要；在 `report.md` 中说明过程，图片放入该报告的 `assets/`。
-3. **校验并提交 Pull Request** — 更新索引，人工核对数据、论文 DOI 与公开授权，勾选 PR 合规确认清单，等待维护者审阅。
+- **已登记的链接稿**可用 `oic report update` 提交新版本，修订后重新审核。
+- **历史归档稿**请在原目录修订，沿用原来的 `slug` 和 `noteNumber`。已有待审预览或未处理的 PR 时，请先确认原稿状态，避免重复投稿。
 
-在已克隆的仓库根目录执行：
-
-```sh
-git switch -c report/my-report
-cp -R templates/example-report reports/my-report
-
-# 编辑 meta.json、report.md；如有图，放入 reports/my-report/assets/
-python3 scripts/validate_gallery.py --rebuild-index
-python3 scripts/validate_gallery.py
-
-git add reports/my-report index.json
-git commit -m "Add reproduction report for my circuit"
-```
-
-随后推送自己的分支并发起 PR。经审阅合入 `main` 后，报告会同步到平台。字段说明、图片格式与投稿细节见 **[CONTRIBUTING.md](CONTRIBUTING.md)**。
-
-### 已有报告，从原来的渠道修订
-
-| 稿件来源 | 正文与信息填写 | 修订方式 |
-| :--- | :--- | :--- |
-| **GitHub PR 稿** | 本仓库的 `meta.json`、`report.md` 与可选图片；`source` 为 `github_pr`。 | 修改原报告目录，再提交 PR 审阅；不要新建一份重复报告。 |
-| **oic 在线稿** | 按[在线投稿说明](CONTRIBUTING.md#使用-oic-在线投稿)准备 Markdown；赛题、作者和工具链来自平台关联记录。 | 在平台修订原稿，由平台核验作者或管理员身份；不要将已有在线稿重复投到本仓库。 |
-
-网站设计报告专区同时展示这两类稿件，本仓库仅收录 GitHub PR 稿。`oic` 也支持同步在线预览并创建 PR，具体选项见 [oic 投稿工作流](https://github.com/OpenIC-Lab/oic#readme)；修订时以报告显示的来源为准。
+[历史稿维护说明](CONTRIBUTING.md) · [在线投稿说明](CONTRIBUTING.md#使用-oic-在线投稿)
 
 <details>
 <summary><strong>报告目录与展示约定</strong></summary>
