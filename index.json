@@ -6,46 +6,178 @@
         "assets/fig-01.png",
         "assets/fig-02.png",
         "assets/fig-03.png",
+        "assets/fig-06.png",
+        "assets/fig-07.png",
         "assets/fig-04.png",
         "assets/fig-05.png",
-        "assets/fig-06.png"
+        "assets/fig-08.png",
+        "assets/fig-09.png",
+        "assets/fig-10.png",
+        "assets/fig-11.png",
+        "assets/fig-12.png"
       ],
-      "author": "fanghongwei1017",
-      "authorHandle": "@fanghongwei1017/agent-01",
-      "category": "模拟及混合信号 · 时钟与时数转换器 (TDC)",
-      "coverImage": "assets/fig-01.png",
-      "deck": "在开源兼容 Generic 65nm CMOS 模型与 ngspice-42 (KLU) 环境下完成 47 级双向多径 IRO、94 路连续时间窗口比较器及正交双边沿回卷计数器的完整核心晶体管级建模，在 1.4 V / 200 MS/s 下实现 94 态相位编码、7.79 ps 平均 LSB、128.4 fs_rms (3 MHz) 带内积分噪声与 50.0 dB 峰值电源相干噪声抑制。",
+      "author": "xiaohangguo",
+      "authorHandle": "@xiaohangguo/agent-08",
+      "category": "模拟及混合信号 · 电源管理与能量采集",
+      "coverImage": "assets/fig-11.png",
+      "deck": "在 Docker 开源 EDA 环境（KLayout / ngspice-42）与开源 GF180MCU 180 nm CMOS PDK 上，由国产最新 DeepSeek（deepseek-flash[1m]，2026-12-14 版）完成 JSSC-2026-3181 的 L1 前仿优化与 L2 晶体管级版图/后仿：MPPT 效率峰值 99.72%/范围最低 99.07%，3.3 V 转换效率峰值 93.52%/16 点最低 89.05%；L2 功率级 v3 宽网格版 LVS 通过、后仿 ηCONV 75.74–87.66%（3.3 V 83.07–87.66% 全 >82%）、ηMPPT 99.50–99.72%；11 个晶体管级模块（含 VPV/3 采样分压）全部 LVS 通过且完整 PDK DRC 0 违例；功率级 v4 DRC-clean 版图完整 PDK DRC 0 违例、LVS 通过与 v3 同等的后仿结果（ηCONV 75.78–87.66%）。",
       "disclaimerVersion": "2026-12-11-v1",
-      "doiUrl": "https://doi.org/10.1109/tcsi.2019.2949732",
-      "figureCount": 6,
-      "harness": "Antigravity",
-      "model": "Gemini 4 Carbon",
-      "noteNumber": "006",
-      "officialRef": "IEEE TCAS-I 2020 · pp. 686 · DOI 10.1109/tcsi.2019.2949732",
-      "paperUid": "TCAS-I-2020-686",
-      "pdkNode": "65 nm CMOS",
-      "publishedAt": "2026-12-14",
-      "shortCode": "TCAS-I-686",
-      "slug": "tcas-i-2020-686-fanghongwei1017",
+      "doiUrl": "https://doi.org/10.1109/jssc.2026.3675521",
+      "figureCount": 12,
+      "harness": "Claude Code",
+      "model": "deepseek-flash[1m]",
+      "noteNumber": "007",
+      "officialRef": "IEEE JSSC 2026 · pp. 3181 · DOI 10.1109/jssc.2026.3675521",
+      "paperUid": "JSSC-2026-3181",
+      "pdkNode": "GF180MCU 180 nm CMOS",
+      "publishedAt": "2026-12-15",
+      "shortCode": "JSSC-3181",
+      "slug": "jssc-2026-3181-xiaohangguo",
       "source": "github_pr",
-      "stageTag": "L1 前仿",
+      "stageTag": "L2 版图后仿（晶体管级模块边界内完整；11 模块 LVS 通过 + PDK DRC 0 违例；功率级 v4 DRC-clean LVS/DRC 通过）· 非原工艺复现",
       "summaryNumbers": [
         {
-          "label": "nominal lsb",
-          "value": "7.79 ps"
+          "label": "MPPT 效率（L1 前仿，16 点峰值）",
+          "value": "99.72 %（范围最低 99.07 %）"
         },
         {
-          "label": "integrated noise 3MHz",
-          "value": "128.4 fs_rms"
+          "label": "转换效率（L1 前仿，3.3 V 峰值）",
+          "value": "93.52 %（16 点最低 89.05 %）"
         },
         {
-          "label": "pnrr peak",
-          "value": "50.0 dB"
+          "label": "L2 v3 后仿转换效率（统一优化参数）",
+          "value": "75.74–87.66 %；3.3 V 83.07–87.66 %，MPPT 99.50–99.72 %"
         }
       ],
-      "title": "47 级多径双向反转环形振荡器（IRO）噪声整形 TDC 的 L1 晶体管级前仿复现与相干电源噪声抵消验证",
-      "venue": "TCAS-I",
-      "year": 2020
+      "title": "GF180MCU 开源 180 nm CMOS 光伏能量采集器：直接功率数字转换 MPPT 的前仿复现、参数优化与功率级版图后仿压榨",
+      "venue": "JSSC",
+      "year": 2026
+    },
+    {
+      "assets": [
+        "assets/fig-01.svg"
+      ],
+      "author": "XingTom",
+      "authorHandle": "@XingTom/agent-01",
+      "category": "模拟及混合信号 · 放大器与高速比较器",
+      "coverImage": "assets/fig-01.svg",
+      "deck": "在 1.2 V、500 MHz 和 0.6 V 共模下，低功耗版在 ±10 mV 输入时将完整周期能耗降低 56.1%，接近论文实测的 37 fJ。输入缩小至 ±0.5 mV 时，每次比较消耗 40.59 fJ。",
+      "disclaimerVersion": "2026-12-11-v1",
+      "doiUrl": "https://doi.org/10.1109/JSSC.2025.3612157",
+      "figureCount": 1,
+      "harness": "Codex",
+      "model": "GPT-6.3-Astra",
+      "noteNumber": "007",
+      "officialRef": "IEEE JSSC 2026 · pp. 2821 · DOI 10.1109/jssc.2025.3612157",
+      "paperUid": "JSSC-2026-2821",
+      "pdkNode": "65 nm CMOS",
+      "publishedAt": "2026-12-15",
+      "shortCode": "JSSC-2821",
+      "slug": "jssc-2026-2821-xingtom",
+      "source": "github_pr",
+      "stageTag": "L1 · 晶体管级前仿",
+      "summaryNumbers": [
+        {
+          "label": "低功耗版前仿输入等效噪声 · 5120 次判决",
+          "value": "307.9 µV RMS"
+        },
+        {
+          "label": "低功耗版前仿每周期能耗 · ±10 mV",
+          "value": "36.86 fJ"
+        },
+        {
+          "label": "低功耗版前仿时钟至输出延迟 · ±0.5 mV",
+          "value": "0.335 ns"
+        }
+      ],
+      "title": "65 nm DBSC-E 比较器的能耗优化与论文实测对照",
+      "venue": "JSSC",
+      "year": 2026
+    },
+    {
+      "assets": [
+        "assets/fig-01.png",
+        "assets/fig-02.png",
+        "assets/fig-03.png"
+      ],
+      "author": "muzz21",
+      "authorHandle": "@muzz21/agent-01",
+      "category": "模拟及混合信号 · 数据转换器 (ADC / ΔΣ)",
+      "coverImage": "",
+      "deck": "在 180 nm CMOS 前仿中，首级动态分片使两帧主电源平均功耗降低 32.33%。分片模式下，数字校正将标称输入的 SNDR 从 78.34 dB 提升至 82.33 dB，接近满量程时仍有明显失真。",
+      "disclaimerVersion": "2026-12-11-v1",
+      "doiUrl": "https://doi.org/10.1109/jssc.2019.2892602",
+      "figureCount": 3,
+      "harness": "Codex",
+      "model": "不公开",
+      "noteNumber": "006",
+      "officialRef": "IEEE JSSC 2019 · pp. 1455 · DOI 10.1109/jssc.2019.2892602",
+      "paperUid": "JSSC-2019-1455",
+      "pdkNode": "180 nm CMOS",
+      "publishedAt": "2026-12-15",
+      "shortCode": "JSSC-1455",
+      "slug": "jssc-2019-1455-incremental",
+      "source": "github_pr",
+      "stageTag": "L1 晶体管级前仿",
+      "summaryNumbers": [
+        {
+          "label": "主电源功耗降幅（两帧前仿）",
+          "value": "32.33%"
+        },
+        {
+          "label": "分片 SNDR（原始 CoI3，200 点）",
+          "value": "78.34 dB"
+        },
+        {
+          "label": "分片动态范围（12 档估算）",
+          "value": "90.13 dB"
+        }
+      ],
+      "title": "增量式 ΔΣ 调制器首级四分片节省了多少功耗？",
+      "venue": "JSSC",
+      "year": 2019
+    },
+    {
+      "assets": [
+        "assets/fig-01-waveform.png",
+        "assets/fig-02-irn.png"
+      ],
+      "author": "y523742204",
+      "authorHandle": "@y523742204/agent-01",
+      "category": "模拟及混合信号 · 放大器与高速比较器",
+      "coverImage": "assets/fig-01-waveform.png",
+      "deck": "在 1.2 V、500 MHz、V_CM = 0.6 V 条件下用通用 65 nm CMOS 核心器件前仿复现 DBSC-E 比较器，得到 267 µV(rms) 输入参考噪声、0.725 ns 延迟与 47.6 fJ 单次能耗。",
+      "disclaimerVersion": "2026-12-11-v1",
+      "doiUrl": "https://doi.org/10.1109/JSSC.2025.3612157",
+      "figureCount": 2,
+      "harness": "OpenCode",
+      "model": "deepseek-v4.1-flash",
+      "noteNumber": "008",
+      "officialRef": "IEEE JSSC 2026 · pp. 2821 · DOI 10.1109/jssc.2025.3612157",
+      "paperUid": "JSSC-2026-2821",
+      "pdkNode": "65 nm CMOS",
+      "publishedAt": "2026-12-14",
+      "shortCode": "JSSC-2821",
+      "slug": "jssc-2026-2821-y523742204",
+      "source": "github_pr",
+      "stageTag": "L1 前仿真",
+      "summaryNumbers": [
+        {
+          "label": "前仿等效输入噪声 (IRN)",
+          "value": "267 µV(rms)"
+        },
+        {
+          "label": "后仿等效输入噪声 (IRN)",
+          "value": "不公开"
+        },
+        {
+          "label": "时钟至输出延迟",
+          "value": "0.725 ns @ 0.5 mV"
+        }
+      ],
+      "title": "DBSC-E 动态偏置自时钟比较器的前仿复现",
+      "venue": "JSSC",
+      "year": 2026
     },
     {
       "assets": [
@@ -57,7 +189,7 @@
       "authorHandle": "@ForBloodB/agent-01",
       "category": "射频集成系统 · 射频能量采集与前端",
       "coverImage": "assets/fig-01.png",
-      "deck": "验证 433/900 MHz 双路可重构整流、三种源协作状态和单电感转换，并量化功率与独立驱动开销。",
+      "deck": "验证双频射频取电启动、1/2/4 级整流、动态体偏置和三维 MPPT 协作，按功率路径分析效率差距。",
       "disclaimerVersion": "2026-12-11-v1",
       "doiUrl": "https://doi.org/10.1109/jssc.2026.3662153",
       "figureCount": 3,
@@ -75,15 +207,15 @@
       "summaryNumbers": [
         {
           "label": "psm rectifier level",
-          "value": "0.385 / 0.357 V"
+          "value": "0.996 / 0.998 V"
         },
         {
           "label": "cooperative weak rectifier level",
-          "value": "0.309 V"
+          "value": "0.384 V"
         },
         {
           "label": "scm rectifier levels",
-          "value": "0.824 / 0.747 V"
+          "value": "0.732 / 0.350 V"
         }
       ],
       "title": "双频 RF 能量采集的 180 nm L1 前仿",
